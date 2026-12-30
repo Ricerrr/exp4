@@ -2,7 +2,7 @@ import axios from 'axios'
 
 const api = axios.create({
   baseURL: import.meta.env.PROD
-    ? 'https://exp4-production.up.railway.app/api'
+    ? 'https://exp6-u0by.onrender.com/api'
     : '/api'
 })
 
